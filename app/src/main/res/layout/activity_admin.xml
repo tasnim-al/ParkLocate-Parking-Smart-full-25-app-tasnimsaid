@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/login"
+    android:padding="20dp">
+    <EditText
+        android:id="@+id/edtLN"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Location Name" />
+    <EditText
+        android:id="@+id/edtS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Status (Available / Full)" />
+    <Button
+        android:id="@+id/Add"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Parking"
+        android:backgroundTint="#0C2B4E"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"/>
+    <Button
+        android:id="@+id/Update"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update Parking"
+        android:backgroundTint="#0C2B4E"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"/>
+    <Button
+        android:id="@+id/Delete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete Parking"
+        android:backgroundTint="#0C2B4E"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>

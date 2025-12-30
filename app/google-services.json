@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "661192389520",
+    "project_id": "parklocate-parking-smarta",
+    "storage_bucket": "parklocate-parking-smarta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661192389520:android:3acf0089b45aa3b1bcb915",
+        "android_client_info": {
+          "package_name": "com.example.parklocateparkingsmartfull25app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhhJmsA21nCes41Vakd9nVB50kEX9jndE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
